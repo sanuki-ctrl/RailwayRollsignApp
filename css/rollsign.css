@@ -166,6 +166,13 @@ button {
         font-size: 13px;
     }
 
+.rs-project-load-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
 
 /* =================================
    セクション
