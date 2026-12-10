@@ -1,0 +1,1773 @@
+
+/* =================================
+   基本設定
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f5f8;
+    color: #202a38;
+    font-family: "Yu Gothic UI", "Meiryo", sans-serif;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =================================
+   アプリ全体
+================================= */
+
+.rs-app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =================================
+   ヘッダー
+================================= */
+
+.rs-header {
+    height: 72px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #172333;
+    color: white;
+}
+
+.rs-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.rs-brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #2783c6;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.rs-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+    .rs-brand-text strong {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .rs-brand-text span {
+        font-size: 10px;
+        color: #aab8c8;
+        letter-spacing: 1px;
+    }
+
+.rs-header-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #d5e0eb;
+}
+
+.rs-status-dot {
+    width: 8px;
+    height: 8px;
+    background: #e7ad45;
+    border-radius: 50%;
+}
+
+
+/* =================================
+   メイン領域
+================================= */
+
+.rs-main {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 36px 28px;
+    flex: 1;
+}
+
+.rs-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+
+/* =================================
+   タイトル
+================================= */
+
+.rs-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.rs-eyebrow {
+    color: #3186bf;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.rs-welcome h1 {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.rs-welcome p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.rs-project-info {
+    background: white;
+    border: 1px solid #e3e8ee;
+    border-radius: 10px;
+    padding: 13px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 190px;
+}
+
+    .rs-project-info span {
+        font-size: 10px;
+        color: #8492a3;
+    }
+
+    .rs-project-info strong {
+        font-size: 13px;
+    }
+
+
+/* =================================
+   セクション
+================================= */
+
+.rs-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rs-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .rs-section-heading h2 {
+        margin: 0 0 5px;
+        font-size: 19px;
+    }
+
+    .rs-section-heading p {
+        margin: 0;
+        color: #8492a3;
+        font-size: 12px;
+    }
+
+.rs-status-label {
+    font-size: 11px;
+    color: #946b27;
+    background: #fff4dc;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+
+/* =================================
+   方向幕プレビュー
+================================= */
+
+.rs-display-frame {
+    background: #202831;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px #1b27351c;
+}
+
+.rs-display-inner {
+    min-height: 230px;
+    background: #070a0d;
+    border: 3px solid #444c54;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 14px 20px;
+}
+
+.rs-display-top {
+    color: #8593a0;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.rs-display-content {
+    text-align: center;
+    padding: 20px 5px;
+}
+
+.rs-display-message {
+    color: #c7d1dc;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.rs-display-sub {
+    color: #788795;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.rs-display-bottom {
+    text-align: right;
+    color: #64717e;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   操作ボタン
+================================= */
+
+.rs-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+    .rs-controls button {
+        min-height: 46px;
+        padding: 0 22px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: bold;
+        border: none;
+    }
+
+.rs-control-button {
+    background: #e1e6ec;
+    color: #7a8795;
+}
+
+.rs-play-button {
+    background: #287db7;
+    color: white;
+}
+
+.rs-controls button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.rs-help {
+    margin: -5px 0 0;
+    text-align: center;
+    color: #8793a1;
+    font-size: 11px;
+}
+
+
+/* =================================
+   機能メニュー
+================================= */
+
+.rs-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.rs-feature-card {
+    position: relative;
+    background: white;
+    border: 1px solid #e5eaf0;
+    border-radius: 12px;
+    padding: 22px;
+    transition: box-shadow 0.2s;
+}
+
+    .rs-feature-card:hover {
+        box-shadow: 0 5px 18px #17233312;
+    }
+
+.rs-feature-number {
+    color: #3186bf;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.rs-feature-card h3 {
+    margin: 12px 0 8px;
+    font-size: 17px;
+}
+
+.rs-feature-card p {
+    margin: 0 0 18px;
+    min-height: 40px;
+    color: #7b8795;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.rs-coming {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #edf3f8;
+    color: #59758e;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+
+/* =================================
+   フッター
+================================= */
+
+.rs-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 30px;
+    border-top: 1px solid #e2e7ed;
+    color: #8995a3;
+    font-size: 11px;
+}
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-header {
+        height: 62px;
+        padding: 0 16px;
+    }
+
+    .rs-main {
+        padding: 25px 16px;
+    }
+
+    .rs-welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+        .rs-welcome h1 {
+            font-size: 24px;
+        }
+
+    .rs-project-info {
+        width: 100%;
+    }
+
+    .rs-display-inner {
+        min-height: 190px;
+    }
+
+    .rs-display-message {
+        font-size: 19px;
+    }
+
+    .rs-controls {
+        gap: 7px;
+    }
+
+        .rs-controls button {
+            padding: 0 10px;
+            font-size: 11px;
+        }
+
+    .rs-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rs-footer {
+        padding: 16px;
+        gap: 10px;
+        font-size: 10px;
+    }
+}
+
+/* =================================
+   画像プレビュー
+================================= */
+
+.rs-display-content {
+    flex: 1;
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.rs-display-image {
+    display: block;
+    max-width: 100%;
+    max-height: 165px;
+    object-fit: contain;
+}
+
+
+/* =================================
+   画像管理パネル
+================================= */
+
+.rs-manager-panel {
+    background: white;
+    border: 1px solid #e3e8ee;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* =================================
+   画像追加ボタン
+================================= */
+
+.rs-upload-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.rs-upload-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 22px;
+    overflow: hidden;
+    background: #287db7;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .rs-upload-button:hover {
+        background: #206b9f;
+    }
+
+.rs-file-input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.rs-upload-info {
+    color: #8492a3;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   状態表示
+================================= */
+
+.rs-message {
+    padding: 12px 14px;
+    background: #edf5fb;
+    border-radius: 7px;
+    color: #376c96;
+    font-size: 12px;
+}
+
+.rs-warning {
+    padding: 12px 14px;
+    background: #fff7e8;
+    border-radius: 7px;
+    color: #916b2b;
+    font-size: 12px;
+}
+
+    .rs-warning ul {
+        margin: 8px 0 0;
+        padding-left: 22px;
+        line-height: 1.8;
+    }
+
+
+/* =================================
+   画像一覧
+================================= */
+
+.rs-image-list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e7ebf0;
+    color: #344256;
+    font-size: 13px;
+}
+
+    .rs-image-list-heading span {
+        color: #8793a1;
+        font-size: 11px;
+    }
+
+.rs-image-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/* =================================
+   画像一覧の各行
+================================= */
+
+.rs-image-row {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    padding: 12px;
+    background: #fafbfd;
+    border: 1px solid #e5eaf0;
+    border-radius: 9px;
+    cursor: grab;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+    .rs-image-row:hover {
+        background: #f3f7fb;
+    }
+
+    .rs-image-row.is-selected {
+        background: #eef6fc;
+        border-color: #4a9bd0;
+    }
+
+    .rs-image-row.is-dragging {
+        opacity: 0.45;
+    }
+
+
+/* =================================
+   サムネイル
+================================= */
+
+.rs-image-select {
+    width: 92px;
+    height: 62px;
+    padding: 3px;
+    background: #10151b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+    .rs-image-select img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+
+/* =================================
+   ファイル情報
+================================= */
+
+.rs-image-meta {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+    .rs-image-meta strong {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: #344256;
+        font-size: 12px;
+    }
+
+    .rs-image-meta span {
+        color: #8793a1;
+        font-size: 10px;
+    }
+
+.rs-selected-label {
+    color: #287db7 !important;
+    font-weight: bold;
+}
+
+
+/* =================================
+   画像操作ボタン
+================================= */
+
+.rs-image-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+    .rs-image-actions button {
+        min-width: 34px;
+        height: 34px;
+        padding: 0 8px;
+        background: #e8edf2;
+        color: #526173;
+        border: none;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .rs-image-actions button:hover:not(:disabled) {
+            background: #d9e3ed;
+        }
+
+        .rs-image-actions button:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+    .rs-image-actions .rs-delete-button {
+        background: #f9e9e9;
+        color: #b44e4e;
+    }
+
+        .rs-image-actions .rs-delete-button:hover {
+            background: #f3dada;
+        }
+
+
+/* =================================
+   空の画像一覧
+================================= */
+
+.rs-empty-list {
+    padding: 38px 15px;
+    background: #fafbfd;
+    border: 1px dashed #d6dee7;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.rs-empty-icon {
+    font-size: 30px;
+    color: #9caaba;
+}
+
+.rs-empty-list strong {
+    display: block;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #536173;
+}
+
+.rs-empty-list p {
+    margin: 8px 0 0;
+    color: #8995a3;
+    font-size: 11px;
+}
+
+
+/* =================================
+   画像一覧の下部
+================================= */
+
+.rs-list-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 13px;
+    border-top: 1px solid #e7ebf0;
+    color: #8793a1;
+    font-size: 10px;
+}
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-manager-panel {
+        padding: 14px;
+    }
+
+    .rs-upload-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .rs-image-row {
+        grid-template-columns: 72px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .rs-image-select {
+        width: 72px;
+        height: 55px;
+    }
+
+    .rs-image-actions {
+        grid-column: 1 / -1;
+        justify-content: flex-end;
+    }
+
+    .rs-list-footer {
+        flex-direction: column;
+    }
+}
+
+/* =================================
+   幕全体画像の情報
+================================= */
+
+.rs-sheet-information {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 13px;
+    background: #f5f8fb;
+    border-radius: 8px;
+    color: #536173;
+    font-size: 12px;
+}
+
+    .rs-sheet-information span {
+        color: #8492a3;
+        font-size: 11px;
+    }
+
+
+/* =================================
+   分割設定
+================================= */
+
+.rs-splitter-settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: end;
+    gap: 14px;
+}
+
+.rs-split-setting {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+    .rs-split-setting label {
+        font-size: 12px;
+        color: #536173;
+        font-weight: bold;
+    }
+
+    .rs-split-setting select,
+    .rs-split-setting input {
+        width: 100%;
+        min-height: 42px;
+        padding: 8px 10px;
+        border: 1px solid #dce3eb;
+        border-radius: 7px;
+        background: white;
+        color: #344256;
+        font-family: inherit;
+        font-size: 12px;
+    }
+
+        .rs-split-setting select:focus,
+        .rs-split-setting input:focus {
+            outline: 2px solid #9bc8e7;
+            border-color: #287db7;
+        }
+
+.rs-auto-split-button {
+    min-height: 42px !important;
+}
+
+
+/* =================================
+   分割プレビュー
+================================= */
+
+.rs-split-preview-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 10px;
+}
+
+    .rs-split-preview-heading strong {
+        color: #344256;
+        font-size: 13px;
+    }
+
+    .rs-split-preview-heading span {
+        color: #8492a3;
+        font-size: 11px;
+    }
+
+.rs-splitter-wrapper {
+    width: 100%;
+    padding: 10px;
+    background: #202831;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.rs-splitter-stage {
+    position: relative;
+    width: 100%;
+    background: #090c10;
+    overflow: hidden;
+    user-select: none;
+}
+
+.rs-splitter-source {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+}
+
+.rs-splitter-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+
+/* =================================
+   分割線
+================================= */
+
+.rs-splitter-handle {
+    position: absolute;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+    touch-action: none;
+    user-select: none;
+}
+
+    /* 左右に分割する縦線 */
+
+    .rs-splitter-handle.is-x {
+        top: 0;
+        bottom: 0;
+        width: 22px;
+        transform: translateX(-50%);
+        cursor: col-resize;
+    }
+
+        .rs-splitter-handle.is-x::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            transform: translateX(-50%);
+            background: #35a5ef;
+            box-shadow: 0 0 8px #35a5ef;
+        }
+
+    /* 上下に分割する横線 */
+
+    .rs-splitter-handle.is-y {
+        left: 0;
+        right: 0;
+        height: 22px;
+        transform: translateY(-50%);
+        cursor: row-resize;
+    }
+
+        .rs-splitter-handle.is-y::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 3px;
+            transform: translateY(-50%);
+            background: #35a5ef;
+            box-shadow: 0 0 8px #35a5ef;
+        }
+
+
+/* 分割位置の説明 */
+
+.rs-split-description {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #8492a3;
+    font-size: 11px;
+}
+
+
+/* =================================
+   分割実行ボタン
+================================= */
+
+.rs-split-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+    .rs-split-actions button {
+        min-height: 44px;
+        padding: 0 18px;
+    }
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-splitter-settings {
+        grid-template-columns: 1fr;
+    }
+
+    .rs-split-preview-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .rs-splitter-wrapper {
+        padding: 5px;
+    }
+
+    .rs-split-actions {
+        flex-direction: column;
+    }
+
+        .rs-split-actions button {
+            width: 100%;
+        }
+}
+
+/* =================================
+   表示方式設定
+================================= */
+
+.rs-setting-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+    .rs-setting-control label {
+        color: #536173;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .rs-setting-control select {
+        width: 100%;
+        max-width: 520px;
+        min-height: 43px;
+        padding: 8px 12px;
+        border: 1px solid #dce3eb;
+        border-radius: 7px;
+        background: white;
+        color: #344256;
+        font-family: inherit;
+        font-size: 13px;
+    }
+
+
+/* =================================
+   種類別設定
+================================= */
+
+.rs-type-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 17px;
+    background: #f5f8fb;
+    border: 1px solid #e4eaf0;
+    border-radius: 9px;
+}
+
+    .rs-type-settings p {
+        margin: 0;
+        color: #8492a3;
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+
+/* =================================
+   設定内容の確認
+================================= */
+
+.rs-setting-summary {
+    padding: 17px;
+    background: #edf4fa;
+    border: 1px solid #dce9f4;
+    border-radius: 9px;
+}
+
+.rs-setting-summary-title {
+    margin-bottom: 13px;
+    color: #376c96;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.rs-setting-summary-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+    .rs-setting-summary-content > div {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .rs-setting-summary-content span {
+        color: #8091a3;
+        font-size: 10px;
+    }
+
+    .rs-setting-summary-content strong {
+        color: #344256;
+        font-size: 12px;
+    }
+
+.rs-setting-summary > p {
+    margin: 14px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid #d6e3ee;
+    color: #60778c;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   表示方式別プレビュー
+================================= */
+
+/* ロール式 */
+
+.rs-display-image.rs-mode-roll {
+    object-fit: contain;
+}
+
+
+/* LED式 */
+
+.rs-display-image.rs-mode-led {
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+
+/* 回転式 */
+
+.rs-display-image.rs-mode-rotary {
+    object-fit: contain;
+    backface-visibility: hidden;
+}
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-setting-summary-content {
+        grid-template-columns: 1fr;
+    }
+
+    .rs-setting-control select {
+        max-width: none;
+    }
+
+    .rs-setting-summary {
+        padding: 13px;
+    }
+}
+
+/* =================================
+   プレビューアニメーション領域
+================================= */
+
+.rs-display-content {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+
+
+
+/* =================================
+   アニメーションレイヤー
+================================= */
+
+.rs-transition-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #070a0d;
+    pointer-events: none;
+    z-index: 10;
+    isolation: isolate;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   スクロールアニメーション用レイヤー
+================================= */
+
+.rs-transition-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    overflow: hidden;
+    background: #070a0d;
+    pointer-events: none;
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   画像連結トラック
+================================= */
+
+.rs-scroll-track {
+    position: absolute;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    box-sizing: content-box;
+    background: transparent;
+    white-space: nowrap;
+    will-change: transform;
+}
+
+
+/* =================================
+   画像のフレーム
+================================= */
+
+.rs-scroll-frame {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    overflow: hidden;
+    background: #070a0d;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   スクロール画像
+================================= */
+
+.rs-scroll-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none !important;
+    max-height: none !important;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    object-fit: fill;
+    vertical-align: top;
+    user-select: none;
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   回転式専用レイヤー
+================================= */
+
+.rs-transition-layer-overlay {
+    perspective: 900px;
+}
+
+.rs-rotation-frame {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: #070a0d;
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+.rs-rotation-image {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 165px;
+    object-fit: contain;
+    backface-visibility: hidden;
+}
+
+
+/* =================================
+   LED式：消灯表示
+================================= */
+
+.rs-led-blackout {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #070a0d;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 20;
+}
+
+
+/* =================================
+   プレビュー領域
+================================= */
+
+.rs-display-content {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* =================================
+   LED式：消灯表示
+================================= */
+
+.rs-led-blackout {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #070a0d;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 20;
+}
+
+
+/* =================================
+   プレビュー領域
+================================= */
+
+.rs-display-content {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+
+/* =================================
+   幕回し設定パネル
+================================= */
+
+.rs-playback-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 18px;
+    background: white;
+    border: 1px solid #e4eaf0;
+    border-radius: 10px;
+}
+
+.rs-playback-setting {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+    .rs-playback-setting label {
+        color: #536173;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .rs-playback-setting select {
+        width: 100%;
+        min-height: 42px;
+        padding: 8px 11px;
+        background: white;
+        border: 1px solid #dce3eb;
+        border-radius: 7px;
+        color: #344256;
+        font-family: inherit;
+        font-size: 12px;
+    }
+
+
+/* =================================
+   速度調整
+================================= */
+
+.rs-speed-setting {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+    border-top: 1px solid #e7ebf0;
+}
+
+.rs-speed-value {
+    color: #287db7;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.rs-speed-setting input[type="range"] {
+    width: 100%;
+    accent-color: #287db7;
+    cursor: pointer;
+}
+
+.rs-speed-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #8793a1;
+    font-size: 10px;
+}
+
+
+/* =================================
+   操作ボタン
+================================= */
+
+.rs-play-button:not(:disabled) {
+    cursor: pointer;
+}
+
+.rs-play-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-playback-panel {
+        grid-template-columns: 1fr;
+        padding: 14px;
+    }
+
+    .rs-speed-setting {
+        grid-column: 1;
+    }
+}
+
+/* =================================
+   プレビューサイズ調整
+================================= */
+
+.rs-display-frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rs-display-inner {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* =================================
+   プレビュー画像
+================================= */
+
+.rs-display-content {
+    position: relative;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    isolation: isolate;
+    box-sizing: border-box;
+}
+
+.rs-display-image {
+    display: block;
+    width: 100%;
+    height: 88%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    flex: 0 1 auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   プレビューサイズ設定
+================================= */
+
+.rs-preview-size-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 17px;
+    background: white;
+    border: 1px solid #e4eaf0;
+    border-radius: 10px;
+}
+
+.rs-preview-size-control {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rs-preview-size-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+    .rs-preview-size-heading label {
+        color: #536173;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .rs-preview-size-heading strong {
+        color: #287db7;
+        font-size: 14px;
+    }
+
+.rs-preview-size-control input[type="range"] {
+    width: 100%;
+    accent-color: #287db7;
+    cursor: pointer;
+}
+
+
+/* =================================
+   コマ番号入力
+================================= */
+
+.rs-frame-number-panel {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 16px;
+    background: white;
+    border: 1px solid #e4eaf0;
+    border-radius: 10px;
+}
+
+.rs-frame-number-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 150px;
+    flex: 1;
+}
+
+    .rs-frame-number-input label {
+        color: #536173;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+.rs-frame-number-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .rs-frame-number-field input {
+        width: 110px;
+        min-height: 42px;
+        padding: 7px 10px;
+        border: 1px solid #dce3eb;
+        border-radius: 7px;
+        font-family: inherit;
+        font-size: 15px;
+        color: #344256;
+    }
+
+    .rs-frame-number-field span {
+        color: #8492a3;
+        font-size: 12px;
+    }
+
+.rs-target-button {
+    min-height: 42px;
+    padding: 0 17px;
+    background: #e8edf2;
+    color: #526173;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .rs-target-button:hover:not(:disabled) {
+        background: #d9e3ed;
+    }
+
+    .rs-target-button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-preview-size-panel {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 14px;
+    }
+
+    .rs-frame-number-panel {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .rs-frame-number-input {
+        width: 100%;
+    }
+
+    .rs-target-button {
+        width: 100%;
+    }
+}
+
+
+/* =================================
+   タッチ操作
+================================= */
+
+.rs-display-content {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    cursor: grab;
+}
+
+    .rs-display-content:active {
+        cursor: grabbing;
+    }
+
+
+/* =================================
+   プレビュー操作案内
+================================= */
+
+.rs-preview-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.rs-preview-operation-hint {
+    color: #8793a1;
+    font-size: 11px;
+}
+
+
+/* =================================
+   全画面ボタン
+================================= */
+
+.rs-fullscreen-button {
+    min-height: 38px;
+    padding: 0 16px;
+    border: 1px solid #dce3eb;
+    border-radius: 7px;
+    background: white;
+    color: #526173;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .rs-fullscreen-button:hover {
+        background: #edf4fa;
+        border-color: #a9cbe3;
+        color: #287db7;
+    }
+
+
+/* =================================
+   全画面表示
+================================= */
+
+.rs-display-content:fullscreen {
+    position: fixed;
+    inset: 0;
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #070a0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    z-index: 99999;
+}
+
+
+    /* 全画面中の画像 */
+
+    .rs-display-content:fullscreen .rs-display-image {
+        width: auto;
+        height: auto;
+        max-width: 95vw;
+        max-height: 88vh;
+        object-fit: contain;
+    }
+
+
+    /* 全画面中のアニメーションレイヤー */
+
+    .rs-display-content:fullscreen .rs-transition-layer {
+        background: #070a0d;
+    }
+
+
+/* =================================
+   Android・タブレット対応
+================================= */
+
+@media (max-width: 650px) {
+
+    .rs-preview-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .rs-preview-operation-hint {
+        line-height: 1.7;
+    }
+
+    .rs-fullscreen-button {
+        width: 100%;
+        min-height: 44px;
+    }
+}
